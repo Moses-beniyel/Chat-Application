@@ -1,0 +1,21 @@
+# Build files
+*.exe
+*.o
+*.obj
+out/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

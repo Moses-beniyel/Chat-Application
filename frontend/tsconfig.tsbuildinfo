@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/pages/chat.tsx","./src/pages/login.tsx","./src/services/api.ts","./src/services/websocket.ts","./src/types/chat.ts"],"version":"5.6.3"}
